@@ -1,8 +1,8 @@
 # Real System Results
 
 Measured on Ubuntu 26.04 (VirtualBox), kernel 7.0.0-31-generic, on 2026-12-31, with
-`python real_system/experiment.py`. Four runs, each with two settings.
-Limit 480 MB (cgroup v2), no swap, 400 MB charged before `editor` asked for 160 MB.
+`python real_system/experiment.py`. Five runs, each with two settings.
+Limit 480 MB (cgroup v2), no swap, about 400 MB charged before `editor` asked for 160 MB.
 
 ## Test processes
 
@@ -22,17 +22,18 @@ Limit 480 MB (cgroup v2), no swap, 400 MB charged before `editor` asked for 160 
 | 2 (17:11) | database, browser | encoder, backup |
 | 3 (17:12:07) | database | encoder, backup, editor |
 | 4 (17:12:20) | database, encoder | encoder, backup |
+| 5 (17:43) | database, browser | encoder, backup |
 
 ## Simulator prediction against Linux
 
 | Setting | Strategy | Predicted | First victim matched | All victims matched |
 |---|---|---|---|---|
-| Equal | Highest Memory | database | 4 of 4 | 1 of 4 |
-| Equal | Priority | backup, encoder | 0 of 4 | 0 of 4 |
-| Equal | Linux-Inspired | encoder | 0 of 4 | 0 of 4 |
-| From priority | Highest Memory | database | 0 of 4 | 0 of 4 |
-| From priority | Priority | backup, encoder | 0 of 4 | 3 of 4 (order reversed) |
-| From priority | Linux-Inspired | encoder | 4 of 4 | 0 of 4 |
+| Equal | Highest Memory | database | 5 of 5 | 1 of 5 |
+| Equal | Priority | backup, encoder | 0 of 5 | 0 of 5 |
+| Equal | Linux-Inspired | encoder | 0 of 5 | 0 of 5 |
+| From priority | Highest Memory | database | 0 of 5 | 0 of 5 |
+| From priority | Priority | backup, encoder | 0 of 5 | 4 of 5 (order reversed) |
+| From priority | Linux-Inspired | encoder | 5 of 5 | 0 of 5 |
 
 ## Explaining the differences
 
@@ -54,8 +55,8 @@ Limit 480 MB (cgroup v2), no swap, 400 MB charged before `editor` asked for 160 
 ## Limits of this experiment
 
 Small Python test programs, a 480 MB cgroup limit, no swap, one virtual machine and
-four runs. It does not show how a whole system behaves when all RAM is exhausted.
+five runs. It does not show how a whole system behaves when all RAM is exhausted.
 
 ## Raw report
 
-real_system/results/report_20261231_174328.md is a later run. The tables above summarise the four earlier runs.
+real_system/results/report_20261231_174328.md is run 5. Runs 1-4 were recorded from the terminal output; their report files are not in this repository.

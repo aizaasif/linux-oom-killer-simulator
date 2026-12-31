@@ -35,7 +35,7 @@ flowchart TD
 
 ## Results
 
-On a real Ubuntu 26.04 VM (4 runs), the first process Linux killed matched **Highest
+On a real Ubuntu 26.04 VM (5 runs), the first process Linux killed matched **Highest
 Memory** when all `oom_score_adj` values were equal, and matched the **Linux-Inspired**
 score when they were set from priority. Linux often killed more processes than the
 simulator predicted. Full tables and explanation: [docs/RESULTS.md](docs/RESULTS.md).
