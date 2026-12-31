@@ -1,0 +1,11 @@
+{
+  "total_ram_mb": 4096,
+  "processes": [
+    {"name": "systemd",       "memory_mb": 150,  "priority": 10, "protected": true},
+    {"name": "gnome-shell",   "memory_mb": 500,  "priority": 8,  "protected": true},
+    {"name": "firefox",       "memory_mb": 1200, "priority": 7,  "protected": false},
+    {"name": "mysql-server",  "memory_mb": 900,  "priority": 9,  "protected": false},
+    {"name": "video-encoder", "memory_mb": 800,  "priority": 2,  "protected": false},
+    {"name": "backup-job",    "memory_mb": 200,  "priority": 1,  "protected": false}
+  ]
+}
