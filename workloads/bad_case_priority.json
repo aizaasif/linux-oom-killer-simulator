@@ -1,0 +1,69 @@
+{
+ "name": "Bad case: Priority-Based",
+ "total_ram_mb": 1000,
+ "jobs": [
+  {
+   "arrival": 0,
+   "name": "worker-1",
+   "memory_mb": 80,
+   "priority": 1,
+   "protected": false,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 0,
+   "name": "worker-2",
+   "memory_mb": 80,
+   "priority": 1,
+   "protected": false,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 0,
+   "name": "worker-3",
+   "memory_mb": 80,
+   "priority": 1,
+   "protected": false,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 0,
+   "name": "worker-4",
+   "memory_mb": 80,
+   "priority": 1,
+   "protected": false,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 0,
+   "name": "worker-5",
+   "memory_mb": 80,
+   "priority": 1,
+   "protected": false,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 1,
+   "name": "memory-hog",
+   "memory_mb": 500,
+   "priority": 3,
+   "protected": false,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 8,
+   "name": "editor",
+   "memory_mb": 450,
+   "priority": 5,
+   "protected": false,
+   "duration": 4,
+   "growth_mb": 0
+  }
+ ]
+}

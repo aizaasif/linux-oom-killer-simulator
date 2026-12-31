@@ -1,0 +1,69 @@
+{
+ "name": "Memory leak",
+ "total_ram_mb": 4096,
+ "jobs": [
+  {
+   "arrival": 0,
+   "name": "system-service",
+   "memory_mb": 300,
+   "priority": 10,
+   "protected": true,
+   "duration": 30,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 0,
+   "name": "web-server",
+   "memory_mb": 800,
+   "priority": 8,
+   "protected": false,
+   "duration": 25,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 1,
+   "name": "leaky-app",
+   "memory_mb": 300,
+   "priority": 4,
+   "protected": false,
+   "duration": 30,
+   "growth_mb": 200
+  },
+  {
+   "arrival": 2,
+   "name": "database",
+   "memory_mb": 900,
+   "priority": 9,
+   "protected": false,
+   "duration": 25,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 4,
+   "name": "video-encoder",
+   "memory_mb": 700,
+   "priority": 2,
+   "protected": false,
+   "duration": 15,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 6,
+   "name": "backup",
+   "memory_mb": 500,
+   "priority": 1,
+   "protected": false,
+   "duration": 10,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 12,
+   "name": "browser",
+   "memory_mb": 900,
+   "priority": 6,
+   "protected": false,
+   "duration": 8,
+   "growth_mb": 0
+  }
+ ]
+}

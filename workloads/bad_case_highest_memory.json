@@ -1,0 +1,42 @@
+{
+ "name": "Bad case: Highest Memory Usage",
+ "total_ram_mb": 1000,
+ "jobs": [
+  {
+   "arrival": 0,
+   "name": "database",
+   "memory_mb": 600,
+   "priority": 10,
+   "protected": false,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 1,
+   "name": "temp-job-1",
+   "memory_mb": 200,
+   "priority": 1,
+   "protected": false,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 2,
+   "name": "temp-job-2",
+   "memory_mb": 200,
+   "priority": 1,
+   "protected": false,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 8,
+   "name": "report",
+   "memory_mb": 200,
+   "priority": 5,
+   "protected": false,
+   "duration": 4,
+   "growth_mb": 0
+  }
+ ]
+}

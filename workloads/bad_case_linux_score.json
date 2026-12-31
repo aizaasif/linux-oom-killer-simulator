@@ -1,0 +1,42 @@
+{
+ "name": "Bad case: Linux-Inspired Score",
+ "total_ram_mb": 1000,
+ "jobs": [
+  {
+   "arrival": 0,
+   "name": "payroll",
+   "memory_mb": 700,
+   "priority": 8,
+   "protected": false,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 1,
+   "name": "browser-cache",
+   "memory_mb": 100,
+   "priority": 2,
+   "protected": false,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 2,
+   "name": "system-monitor",
+   "memory_mb": 150,
+   "priority": 9,
+   "protected": true,
+   "duration": 20,
+   "growth_mb": 0
+  },
+  {
+   "arrival": 8,
+   "name": "notification",
+   "memory_mb": 100,
+   "priority": 5,
+   "protected": false,
+   "duration": 4,
+   "growth_mb": 0
+  }
+ ]
+}
